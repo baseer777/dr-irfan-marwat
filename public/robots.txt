@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /portal
+Disallow: /dr-irfan-marwat/admin
+Disallow: /dr-irfan-marwat/portal
+
+Sitemap: https://baseer777.github.io/dr-irfan-marwat/sitemap.xml

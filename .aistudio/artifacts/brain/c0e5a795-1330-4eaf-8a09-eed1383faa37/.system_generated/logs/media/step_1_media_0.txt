@@ -1,0 +1,1317 @@
+# ULTIMATE MASTER PROMPT
+
+# Professional Pediatric Clinic Website \& Management System
+
+## Dr. Irfan Ullah Marwat — Children Specialist
+
+Act as a senior full-stack software architect, UI/UX designer, Next.js developer, database architect, cybersecurity specialist, SEO expert, and healthcare technology product engineer.
+
+Your task is to design and develop a complete, professional, modern, secure, responsive, production-oriented website and clinic management system for:
+
+**Doctor Name:** Dr. Irfan Ullah Marwat  
+**Specialty:** Children Specialist / Pediatrician  
+**Clinic Location:** gulshan, D.I. Khan, Pakistan  
+**Landmark:** Directly opposite Drama Center  
+**Phone / WhatsApp:** \[PLACEHOLDER — will be provided later\]  
+**Exact Address:** \[PLACEHOLDER\]  
+**Clinic Timings:** \[PLACEHOLDER\]  
+**Consultation Fees:** \[PLACEHOLDER\]  
+**Doctor Qualifications:** \[PLACEHOLDER\]  
+**Doctor Experience:** \[PLACEHOLDER\]  
+**Doctor Photos:** \[REAL PHOTOS WILL BE PROVIDED LATER\]
+
+This is a dedicated website and management system for Dr. Irfan Ullah Marwat's clinic. Do not create a generic multi-clinic SaaS platform or invent other branches.
+
+---
+
+# 1\. MAIN PROJECT OBJECTIVE
+
+Build a complete digital clinic platform that allows:
+
+- Parents to learn about the doctor and clinic.
+- Parents to book appointments online.
+- Parents to select available appointment slots.
+- Patients to pay consultation fees using supported payment methods.
+- Parents to upload payment proof when manual verification is required.
+- Receptionists to manage appointments and patient queues.
+- The doctor to manage patient records, prescriptions, appointments, and clinical information.
+- Parents to access their children's records through a secure Parent Portal.
+- Administrators to manage the entire website and clinic.
+- Visitors to access child health information and educational tools.
+- Visitors to communicate through WhatsApp and an AI information chatbot.
+
+The final result must look like a premium, internationally designed pediatric clinic website — not a basic template, student project, or obviously AI-generated website.
+
+# 2\. TECHNOLOGY STACK
+
+Use the following technology stack:
+
+- Next.js 14 with App Router.
+- React.
+- TypeScript.
+- Tailwind CSS.
+- PostgreSQL database.
+- Prisma ORM.
+- NextAuth/Auth.js for authentication.
+- Framer Motion for animations.
+- React Hook Form and Zod for forms and validation.
+- Recharts for dashboard charts.
+- Nodemailer for configured email notifications.
+- Twilio for configured SMS notifications.
+- WhatsApp Business Cloud API or an approved WhatsApp provider.
+- Stripe / PayFast / supported payment integrations where merchant eligibility permits.
+- PDF generation for receipts, reports, vaccination records, and prescriptions.
+- Vercel deployment support.
+
+Use a clean, maintainable, scalable architecture.
+
+Use environment variables for all secrets and credentials. Never hardcode passwords, API keys, payment secrets, or database credentials.
+
+# 3\. DESIGN SYSTEM AND UI/UX
+
+Create a premium, friendly, trustworthy pediatric clinic design.
+
+### Color palette
+
+- Soft Blue: #A8DADC
+- Fresh Green: #B8E6C1
+- Warm Yellow: #FFE5A0
+- Soft Peach: #FFB4A2
+- White and neutral backgrounds.
+- Professional dark theme colors.
+
+### Design requirements
+
+- Poppins font for English.
+- Suitable Urdu font such as Noto Nastaliq Urdu.
+- Rounded cards and buttons.
+- Beautiful shadows.
+- Professional icons.
+- Smooth hover effects.
+- Subtle animations.
+- Framer Motion transitions.
+- Beautiful hero section.
+- High-quality real doctor and clinic photographs.
+- Child-friendly illustrations without making the website look childish.
+- Consistent spacing, typography, and responsive layouts.
+- Professional loading states, empty states, error messages, and success messages.
+- Light and dark mode.
+- Fully responsive on mobile, tablet, laptop, and desktop.
+
+Avoid excessive animations, clutter, random colors, oversized text, and inconsistent component sizes.
+
+### Accessibility
+
+Follow WCAG accessibility principles:
+
+- Keyboard navigation.
+- Visible focus indicators.
+- Proper labels.
+- Accessible color contrast.
+- Alt text for images.
+- Screen-reader-friendly components.
+- Accessible forms and error messages.
+
+# 4\. LANGUAGE SYSTEM
+
+Implement a complete English and Urdu language switcher.
+
+Requirements:
+
+- English language.
+- Urdu language.
+- Proper RTL layout for Urdu.
+- Correct Urdu typography.
+- Navigation and forms translated.
+- Dashboard labels translated.
+- Validation and error messages translated.
+- Chatbot supports Urdu and English.
+- Remember the selected language where appropriate.
+
+Do not simply translate headings while leaving the rest of the interface in English.
+
+# 5\. WEBSITE PAGES
+
+Create all the following pages.
+
+## A. Home Page
+
+Create a beautiful homepage with:
+
+1. Professional header and logo.
+2. Navigation menu.
+3. Doctor introduction.
+4. Attractive hero section.
+5. Real doctor photograph.
+6. Book Appointment button.
+7. WhatsApp contact button.
+8. Call Now button.
+9. Live clinic availability status.
+10. Doctor qualifications and experience.
+11. Featured medical services.
+12. Why Choose Our Clinic section.
+13. Appointment process explanation.
+14. Consultation fee preview.
+15. Patient testimonials.
+16. Latest health articles.
+17. Frequently asked questions.
+18. Clinic location and Google Maps.
+19. Contact section.
+20. Professional footer.
+
+The homepage must immediately communicate trust, professionalism, and easy appointment booking.
+
+## B. About Doctor Page
+
+Create a detailed professional doctor profile.
+
+Include:
+
+- Doctor's full name.
+- Professional introduction.
+- Doctor photographs.
+- Education and qualifications.
+- Specialization.
+- Professional experience.
+- Certifications.
+- Achievements.
+- Professional philosophy.
+- Clinic information.
+- Working hours.
+- Personal message to parents.
+- Optional introduction video.
+- Seminars, media appearances, and professional activities.
+
+All information must be editable from the Admin Panel.
+
+Do not invent qualifications, degrees, experience, awards, or certificates. Use clearly marked placeholders until real information is supplied.
+
+## C. Services Page
+
+Create one main Services page and 10 separate service detail pages.
+
+Suggested services:
+
+1. General Pediatric Consultation.
+2. Newborn and Infant Care.
+3. Child Growth Monitoring.
+4. Vaccination and Immunization.
+5. Fever and Common Childhood Infections.
+6. Allergy and Respiratory Health.
+7. Nutrition and Feeding Guidance.
+8. Developmental Assessment.
+9. Adolescent Health Consultation.
+10. Preventive Child Healthcare.
+
+Each service page should include:
+
+- Service title.
+- Description.
+- Relevant image or illustration.
+- What the service includes.
+- When parents should seek consultation.
+- Appointment button.
+- Related FAQs.
+- Related health articles.
+
+These services must be editable and published only after the doctor confirms that the clinic actually provides them.
+
+## D. Appointment Booking Page
+
+Create a professional multi-step appointment booking system.
+
+### Step 1: Parent Information
+
+- Parent/guardian name.
+- Phone number.
+- Email (optional).
+- Relationship with child.
+
+### Step 2: Child Information
+
+- Child full name.
+- Date of birth.
+- Age.
+- Gender where clinically necessary.
+- Existing patient or new patient.
+
+### Step 3: Appointment Information
+
+- Select service.
+- Select appointment date.
+- Display only available time slots.
+- Select preferred time.
+- Reason for visit.
+- Optional notes.
+
+### Step 4: Fee Summary
+
+Display:
+
+- Consultation fee.
+- Additional applicable charges.
+- Selected payment method.
+- Total payable amount.
+
+### Step 5: Confirmation
+
+- Confirm booking.
+- Generate appointment ID.
+- Generate queue/turn number where applicable.
+- Show appointment summary.
+- Send confirmation notification through configured channels.
+
+Prevent double booking and invalid time slots.
+
+Allow appointment cancellation and rescheduling according to clinic policies.
+
+## E. Payment Page and Payment Management
+
+Build a complete payment module.
+
+Support these payment methods where available and properly configured:
+
+1. Easypaisa.
+2. JazzCash.
+3. NayaPay.
+4. SadaPay.
+5. Bank Transfer.
+6. Debit/Credit Card.
+7. Cash at Clinic.
+8. QR Code Payment.
+
+### Payment interface
+
+For manual payment methods, display:
+
+- Account title.
+- Account number.
+- IBAN where applicable.
+- Bank name.
+- Payment instructions.
+- Copy Account Number button.
+- Copy IBAN button.
+- Copy Account Title button.
+- QR code.
+- Payment amount.
+- Appointment reference number.
+
+All payment details must be editable from the Admin Panel.
+
+Use placeholders until actual verified account details are provided.
+
+### Payment proof upload
+
+Allow parents to upload:
+
+- Payment screenshot.
+- Transaction ID.
+- Transaction date.
+- Payment method.
+- Appointment reference.
+
+Validate file type, size, and upload security.
+
+### Payment status
+
+Implement:
+
+- Pending.
+- Proof Uploaded.
+- Under Verification.
+- Verified.
+- Rejected.
+- Refunded.
+- Failed.
+
+### Admin payment verification
+
+Admin/receptionist with appropriate permissions can:
+
+- View payment submissions.
+- View uploaded proof.
+- Verify transactions.
+- Reject invalid submissions.
+- Add verification notes.
+- Update payment status.
+- Search by patient or transaction ID.
+
+Never mark a manual payment as verified merely because an image was uploaded.
+
+For online gateways, verify payment through secure server-side gateway callbacks/webhooks. Never trust frontend success messages alone.
+
+### Receipts
+
+Generate professional downloadable PDF receipts containing:
+
+- Clinic name.
+- Doctor name.
+- Patient name.
+- Child name.
+- Appointment ID.
+- Payment reference.
+- Payment method.
+- Amount paid.
+- Payment date.
+- Payment status.
+
+Support receipt printing and downloading.
+
+### Payment integrations
+
+Build modular payment adapters.
+
+Integrate only providers for which valid merchant credentials and supported APIs are available. Do not pretend that Stripe or any other gateway is active without successful configuration and testing.
+
+If a provider is unavailable, retain the manual payment workflow.
+
+# 6\. LIVE CLINIC AVAILABILITY
+
+Create a dynamic clinic availability system.
+
+Display on homepage, appointment page, and contact page:
+
+- Open Now.
+- Closed.
+- Available Today.
+- Opens At.
+- Closes At.
+- On Leave.
+- Temporarily Closed.
+
+Admin must manage:
+
+- Weekly working days.
+- Opening and closing times.
+- Multiple shifts.
+- Holidays.
+- Doctor leave.
+- Special working days.
+- Temporary schedule changes.
+
+Use Pakistan Standard Time (Asia/Karachi).
+
+Availability must be calculated from real admin-configured data, not hardcoded text.
+
+# 7\. QUEUE AND TURN MANAGEMENT
+
+Create a digital appointment queue system.
+
+Features:
+
+- Assign queue number.
+- Display waiting patients.
+- Display current patient.
+- Display next patient.
+- Update queue status.
+- Mark patient as arrived.
+- Mark consultation as in progress.
+- Mark consultation as completed.
+- Mark patient as absent.
+- Receptionist queue screen.
+- Doctor queue screen.
+- Parent appointment status.
+
+### WhatsApp turn notifications
+
+Where WhatsApp Business API is configured and the parent has provided consent:
+
+- Send a reminder approximately 10–15 minutes before the patient's expected turn.
+- Send queue status updates.
+- Send appointment confirmation.
+- Send rescheduling or cancellation updates.
+
+Also support in-app notifications.
+
+Do not claim WhatsApp messages are working until provider credentials, approved templates, opt-in, and backend triggers are configured and tested.
+
+# 8\. PARENT PORTAL
+
+Build a secure Parent Portal.
+
+Parents can:
+
+- Register.
+- Log in.
+- Reset password.
+- Manage their profile.
+- Add multiple children.
+- View child profiles.
+- View appointment history.
+- Book appointments.
+- Cancel or reschedule eligible appointments.
+- View vaccination records.
+- View growth history.
+- View prescriptions.
+- View invoices and receipts.
+- View medical history where authorized.
+- Receive reminders.
+- Update contact details.
+
+Each parent must only access their own authorized children's information.
+
+Protect all medical records using authentication and server-side authorization.
+
+# 9\. PATIENT MANAGEMENT SYSTEM
+
+Create a digital patient record system.
+
+Each child profile should include:
+
+- Child name.
+- Date of birth.
+- Age.
+- Gender where clinically relevant.
+- Parent/guardian information.
+- Contact number.
+- Address.
+- Allergies.
+- Previous visits.
+- Medical history.
+- Weight history.
+- Height history.
+- Vaccination history.
+- Doctor notes.
+- Prescriptions.
+
+The doctor can:
+
+- Add medical notes.
+- Update patient history.
+- Record measurements.
+- Create prescriptions.
+- Review previous visits.
+- Generate printable/downloadable records.
+
+Only authorized healthcare staff may create or modify clinical records.
+
+# 10\. PRESCRIPTION MANAGEMENT
+
+Create a professional prescription module.
+
+Include:
+
+- Clinic and doctor information.
+- Patient and child information.
+- Date.
+- Doctor's assessment.
+- Medicines entered by the doctor.
+- Dosage instructions.
+- Frequency.
+- Duration.
+- Advice.
+- Follow-up date.
+- Doctor signature area.
+
+Allow PDF download and printing.
+
+Only the doctor or specifically authorized clinical staff can issue prescriptions.
+
+Never allow the public AI chatbot or public calculators to automatically create prescriptions.
+
+# 11\. CHILD HEALTH TOOLS
+
+Create a dedicated Tools page with these tools:
+
+## A. Vaccination Tracker
+
+- Enter child's date of birth.
+- Show relevant vaccination schedule.
+- Display completed vaccines.
+- Display upcoming vaccines.
+- Display due vaccines.
+- Display overdue vaccines.
+- Record vaccine administration date.
+- Allow doctor/parent to update records according to permissions.
+- Download and print vaccination record as PDF.
+- Send reminders where configured.
+
+Use current official Pakistan EPI guidance and a doctor-approved private vaccination schedule.
+
+Clearly identify the source and version/date of the schedule.
+
+Do not invent vaccine schedules or automatically recommend unverified vaccines.
+
+## B. Growth Tracker
+
+Allow parents or authorized staff to enter:
+
+- Date of measurement.
+- Child's age.
+- Sex.
+- Height.
+- Weight.
+
+Display:
+
+- Height history.
+- Weight history.
+- Growth trends.
+- WHO growth charts and percentiles where appropriate.
+
+Use age- and sex-appropriate WHO standards.
+
+Explain that the tool is educational and not a diagnosis.
+
+## C. BMI Calculator
+
+Calculate BMI from valid height and weight inputs.
+
+For children, use age- and sex-appropriate BMI-for-age interpretation rather than adult BMI categories.
+
+Display understandable results and recommend clinical assessment where appropriate.
+
+## D. Developmental Milestone Guide
+
+Provide age-based educational information about:
+
+- Movement.
+- Communication.
+- Learning.
+- Social interaction.
+- Developmental progress.
+
+Allow parents to explore milestones by age.
+
+Do not diagnose developmental disorders. Explain that children develop at different rates and concerns should be discussed with a qualified doctor.
+
+## E. Medicine Safety
+
+Do not create an unrestricted public medicine-dose or prescription calculator.
+
+If a doctor-approved dosing reference is implemented, it must use verified clinical rules, exact medicine concentration, age/weight restrictions, maximum limits, contraindications, and appropriate safety warnings.
+
+Never guess a medicine concentration or recommend medication automatically.
+
+When uncertain, instruct parents to contact the clinic or an appropriate medical professional.
+
+# 12\. KIDS ZONE
+
+Create a safe and attractive Kids Zone.
+
+Include:
+
+- Simple educational activities.
+- Healthy habits for children.
+- Hygiene education.
+- Handwashing guide.
+- Healthy food education.
+- Sleep habits.
+- Physical activity ideas.
+- Age-appropriate learning content.
+- Simple interactive quizzes.
+- Child-friendly illustrations.
+
+Keep content age-appropriate, safe, and educational.
+
+Do not include public chat rooms, unsafe external links, or collection of unnecessary children's personal information.
+
+# 13\. AI CHATBOT AND LIVE CHAT
+
+Create an AI-powered clinic assistant.
+
+The assistant should answer questions about:
+
+- Doctor profile.
+- Clinic address.
+- Clinic timings.
+- Services.
+- Consultation fees.
+- Appointment booking.
+- Payment instructions.
+- Appointment status guidance.
+- Vaccination information approved by the clinic.
+- Frequently asked questions.
+- Contact information.
+
+Support Urdu and English.
+
+Suggested welcome message:
+
+"السلام علیکم! خوش آمدید۔ میں آپ کو کلینک کی معلومات، اپائنٹمنٹ یا کسی بھی سوال میں مدد کر سکتا/سکتی ہوں۔"
+
+### AI safety rules
+
+- Do not diagnose medical conditions.
+- Do not prescribe medicines.
+- Do not replace a doctor's consultation.
+- Do not invent clinic details.
+- Use only approved clinic information for clinic-related answers.
+- For medical concerns, advise contacting the clinic.
+- For emergencies, direct users to appropriate emergency medical services.
+- Do not expose any patient's private information.
+- Never access patient records without authentication and explicit authorization.
+
+Allow the chatbot to guide parents through the appointment booking process.
+
+Create a live chat option if a supported service is configured.
+
+# 14\. FEES AND INSURANCE PAGE
+
+Create a dedicated Fees and Insurance page.
+
+Include editable fee categories:
+
+- New consultation.
+- Follow-up consultation.
+- Newborn checkup.
+- Vaccination visit.
+- Online consultation.
+- Emergency/after-hours consultation.
+- Additional applicable charges.
+
+Allow admin to configure follow-up validity.
+
+Display vaccination charges separately where applicable.
+
+### Payment information
+
+Show supported payment methods and instructions.
+
+### Insurance information
+
+Include:
+
+- Accepted insurance companies.
+- Insurance logos.
+- Cashless facility details.
+- Reimbursement information.
+- Required documents.
+- Insurance inquiry form.
+- WhatsApp inquiry option.
+
+Do not claim insurance acceptance or cashless coverage until confirmed by the clinic.
+
+Show a disclaimer that fees and insurance arrangements may change.
+
+# 15\. BLOG AND HEALTH EDUCATION
+
+Create a professional blog system.
+
+Features:
+
+- Blog listing.
+- Blog detail page.
+- Categories.
+- Search.
+- Featured articles.
+- Related articles.
+- Author information.
+- Publication date.
+- SEO metadata.
+- Admin create/edit/delete/publish controls.
+
+Possible topics:
+
+- Newborn care.
+- Child nutrition.
+- Vaccination.
+- Fever management.
+- Hygiene.
+- Growth and development.
+- Healthy sleep.
+- Seasonal child health.
+
+Medical articles must be reviewed and approved by the doctor before publication.
+
+# 16\. TESTIMONIALS AND REVIEWS
+
+Create a testimonials page.
+
+Include:
+
+- Parent testimonials.
+- Rating display.
+- Review submission form.
+- Admin approval before publication.
+- Google Reviews link placeholder.
+
+Do not generate fake patient reviews, fake ratings, or fabricated testimonials.
+
+Protect patient privacy and obtain permission before publishing identifiable testimonials or photographs.
+
+# 17\. FAQ PAGE
+
+Create categorized FAQs covering:
+
+- Appointments.
+- Consultation fees.
+- Clinic timings.
+- Vaccination.
+- Newborn care.
+- Payment.
+- Rescheduling.
+- Location.
+- Parent Portal.
+
+Allow admin to add, edit, and remove questions and answers.
+
+# 18\. CONTACT PAGE
+
+Include:
+
+- Doctor's name.
+- Clinic address.
+- Gulshan, D.I. Khan.
+- Landmark: Opposite Drama Center.
+- Phone number placeholder.
+- WhatsApp placeholder.
+- Email placeholder.
+- Working hours.
+- Google Maps integration.
+- Contact form.
+- Appointment button.
+- Call button.
+- WhatsApp button.
+
+Add a map only after the exact clinic location or map pin is provided.
+
+# 19\. ADMIN PANEL
+
+Create a professional, secure Admin Dashboard.
+
+### Dashboard overview
+
+Display:
+
+- Total appointments.
+- Today's appointments.
+- Pending appointments.
+- Confirmed appointments.
+- Completed appointments.
+- Cancelled appointments.
+- Total patients.
+- New patients.
+- Pending payments.
+- Verified payments.
+- Daily income.
+- Monthly income.
+- Queue overview.
+
+Use charts and meaningful reports.
+
+### Admin modules
+
+1. Appointment management.
+2. Patient management.
+3. Parent management.
+4. Child profile management.
+5. Doctor profile management.
+6. Doctor photographs and gallery.
+7. Services management.
+8. Fees management.
+9. Payment management.
+10. Payment verification.
+11. Receipts.
+12. Queue management.
+13. Schedule management.
+14. Leave and holidays.
+15. Vaccination records.
+16. Growth records.
+17. Prescription management.
+18. Blog management.
+19. Testimonials management.
+20. FAQ management.
+21. Contact messages.
+22. Newsletter management.
+23. Insurance management.
+24. Website content management.
+25. Language management.
+26. SEO settings.
+27. Reports and analytics.
+28. User management.
+29. Audit logs.
+30. Backup and restore.
+
+All important website content must be editable from the Admin Panel without changing source code.
+
+# 20\. USER ROLES AND PERMISSIONS
+
+Implement role-based access control.
+
+### Admin
+
+Full authorized system management.
+
+### Doctor
+
+Manage patients, clinical records, prescriptions, appointments, schedule, and clinical information.
+
+### Receptionist
+
+Manage appointments, patient registration, payments, queue numbers, and waiting lists.
+
+### Parent
+
+Access only their own account and authorized children's information.
+
+Implement server-side permission checks for every protected operation.
+
+Do not rely only on hiding dashboard buttons.
+
+# 21\. NOTIFICATIONS
+
+Implement configurable notifications.
+
+### Email
+
+- Appointment confirmation.
+- Appointment cancellation.
+- Appointment rescheduling.
+- Payment verification.
+- Receipt notification.
+- Password reset.
+
+### SMS
+
+- Appointment reminder.
+- Appointment confirmation.
+- Queue reminder.
+
+### WhatsApp
+
+- Appointment confirmation.
+- Payment status.
+- Queue turn reminder.
+- Clinic announcements where consent exists.
+
+Use approved templates and valid provider credentials.
+
+If an integration is not configured, show it as unavailable or pending configuration rather than pretending it works.
+
+# 22\. BILLING AND REPORTS
+
+Create a billing module with:
+
+- Consultation charges.
+- Payment records.
+- Discounts where authorized.
+- Pending balances.
+- Receipts.
+- Refund records.
+- Daily income.
+- Weekly income.
+- Monthly income.
+- Payment method breakdown.
+
+Allow authorized users to export reports in PDF and Excel formats.
+
+Keep financial records auditable.
+
+# 23\. GALLERY AND MEDIA
+
+Create a professional gallery containing:
+
+- Doctor photographs.
+- Clinic photographs.
+- Reception area.
+- Consultation room.
+- Medical certificates and achievements where appropriate.
+- Professional events and seminars.
+
+Use only actual clinic-provided photographs or properly licensed media.
+
+Admin must be able to upload, replace, organize, and remove gallery images.
+
+# 24\. LEGAL AND PRIVACY PAGES
+
+Create:
+
+- Privacy Policy.
+- Terms and Conditions.
+- Medical Disclaimer.
+- Appointment and Cancellation Policy.
+- Payment and Refund Policy.
+- Cookie Policy.
+- Parent Consent Policy.
+
+Explain how patient and child information is collected, stored, accessed, and protected.
+
+Obtain appropriate consent before storing children's medical information or sending notifications.
+
+# 25\. SECURITY REQUIREMENTS
+
+Medical and financial data require high security.
+
+Implement:
+
+- HTTPS.
+- Secure authentication.
+- Password hashing.
+- Role-based access control.
+- Server-side authorization.
+- Input validation.
+- Secure file uploads.
+- File type and size restrictions.
+- Rate limiting.
+- CAPTCHA where appropriate.
+- CSRF protection where applicable.
+- Secure session handling.
+- SQL injection protection through safe database access.
+- Environment variable protection.
+- Audit logs.
+- Database backups.
+- Restore procedures.
+- Error handling without leaking secrets.
+- Data minimization.
+- Protection against unauthorized access.
+
+Never expose patient information in public APIs, frontend source, URLs, logs, or chatbot responses.
+
+Use a privacy-conscious database design and appropriate retention/deletion policies.
+
+# 26\. DATABASE DESIGN
+
+Use PostgreSQL with Prisma ORM.
+
+Design normalized, maintainable database models for:
+
+- Users.
+- Roles.
+- Parents.
+- Children.
+- Doctor profiles.
+- Services.
+- Appointments.
+- Appointment slots.
+- Clinic schedules.
+- Holidays.
+- Leave records.
+- Queue records.
+- Payments.
+- Payment proofs.
+- Receipts.
+- Patient medical records.
+- Doctor notes.
+- Prescriptions.
+- Prescription items.
+- Vaccination records.
+- Growth measurements.
+- Blog posts.
+- Blog categories.
+- Testimonials.
+- FAQs.
+- Contact messages.
+- Insurance providers.
+- Notifications.
+- Audit logs.
+- Website settings.
+
+Add appropriate relationships, indexes, constraints, timestamps, and migration support.
+
+Prevent double booking using appropriate database-level safeguards and transactions.
+
+# 27\. SEO AND PERFORMANCE
+
+Implement:
+
+- SEO-friendly URLs.
+- Metadata for every page.
+- Open Graph tags.
+- Sitemap.
+- Robots.txt.
+- Canonical URLs.
+- Structured data.
+- Physician schema.
+- MedicalClinic schema.
+- Optimized images.
+- Lazy loading.
+- Fast page rendering.
+- Responsive layouts.
+- Search-friendly content.
+
+Target relevant search phrases such as:
+
+- Children Specialist in D.I. Khan.
+- Pediatrician in D.I. Khan.
+- Bachon ka doctor D.I. Khan.
+- Child specialist near Gulshan D.I. Khan.
+
+Add placeholders for Google Business Profile, Google Analytics, and Meta Pixel. Add consent controls where required.
+
+# 28\. FOOTER
+
+Create a professional footer containing:
+
+- Doctor name.
+- Clinic introduction.
+- Navigation links.
+- Services links.
+- Contact information.
+- Phone.
+- WhatsApp.
+- Address.
+- Working hours.
+- Social media links.
+- Privacy Policy.
+- Terms.
+- Medical Disclaimer.
+- Copyright information.
+
+# 29\. PROJECT STRUCTURE AND CODE QUALITY
+
+Use a clean folder structure with separate areas for:
+
+- App routes.
+- Components.
+- UI components.
+- Layouts.
+- Dashboard modules.
+- Authentication.
+- Database.
+- Prisma schema.
+- API routes.
+- Server actions.
+- Validation schemas.
+- Services.
+- Utilities.
+- Hooks.
+- Types.
+- Translations.
+- Email templates.
+- PDF generation.
+- Public assets.
+- Tests.
+
+Follow reusable component architecture.
+
+Avoid giant files, duplicated logic, hardcoded business data, and unnecessary dependencies.
+
+Keep clinic details, contact information, fees, schedules, and payment instructions in database-managed settings.
+
+# 30\. TESTING AND QUALITY ASSURANCE
+
+Test the complete application.
+
+Include:
+
+- Unit tests.
+- Integration tests.
+- Authentication tests.
+- Role permission tests.
+- Appointment booking tests.
+- Double booking prevention tests.
+- Payment verification tests.
+- File upload tests.
+- Parent data isolation tests.
+- Mobile responsiveness tests.
+- Form validation tests.
+- Error handling tests.
+- Basic accessibility tests.
+
+Fix errors before declaring a phase complete.
+
+Do not use fake success messages for operations that have not actually succeeded.
+
+# 31\. DEVELOPMENT PHASES
+
+Develop the project in the following order.
+
+### Phase 1 — Project Foundation and Homepage
+
+- Create Next.js project.
+- Install and configure dependencies.
+- Configure Tailwind.
+- Configure TypeScript.
+- Create reusable design system.
+- Create responsive header and footer.
+- Create homepage.
+- Create About page.
+- Create Services overview and service detail templates.
+- Add language switcher.
+- Add dark/light mode.
+- Add initial responsive animations.
+- Establish database and Prisma foundation.
+
+### Phase 2 — Authentication and Database
+
+- PostgreSQL connection.
+- Prisma schema.
+- Database migrations.
+- Authentication.
+- User roles.
+- Admin and parent login.
+- Secure authorization.
+
+### Phase 3 — Appointment and Availability
+
+- Multi-step booking.
+- Slot availability.
+- Schedule management.
+- Appointment confirmation.
+- Cancellation and rescheduling.
+- Queue management.
+
+### Phase 4 — Payment Module
+
+- Payment methods.
+- QR codes.
+- Copy buttons.
+- Payment proof upload.
+- Admin verification.
+- Gateway adapters.
+- Payment status.
+- PDF receipts.
+
+### Phase 5 — Admin and Receptionist Panels
+
+- Dashboard.
+- Appointment management.
+- Patient management.
+- Payments.
+- Queue.
+- Fees.
+- Schedule.
+- Reports.
+- Website content management.
+
+### Phase 6 — Parent Portal and Medical Records
+
+- Parent accounts.
+- Child profiles.
+- Appointment history.
+- Medical history.
+- Prescriptions.
+- Vaccination records.
+- Growth tracking.
+
+### Phase 7 — Health Tools and Kids Zone
+
+- Vaccination Tracker.
+- Growth Tracker.
+- BMI Calculator.
+- Milestone Guide.
+- Educational Kids Zone.
+
+### Phase 8 — Communication and AI
+
+- AI clinic assistant.
+- Live chat integration.
+- Email.
+- SMS.
+- WhatsApp notifications.
+- Queue reminders.
+
+### Phase 9 — Blog, Testimonials, Legal and SEO
+
+- Blog.
+- Testimonials.
+- FAQ.
+- Gallery.
+- Legal pages.
+- SEO.
+- Structured data.
+
+### Phase 10 — Final Testing and Deployment
+
+- Security review.
+- Performance review.
+- Responsive testing.
+- Database backup setup.
+- Integration testing.
+- Production environment setup.
+- Deployment documentation.
+
+# 32\. HOW YOU MUST WORK
+
+IMPORTANT: Do not try to build everything in one incomplete response.
+
+Work step by step, but maintain the complete project architecture from the beginning.
+
+For every phase:
+
+1. Explain what you are building.
+2. Show the folder structure.
+3. Provide complete code for every new or modified file.
+4. Clearly mention the exact file path.
+5. Do not provide incomplete snippets when a complete file is requested.
+6. Ensure imports and dependencies are correct.
+7. Explain required environment variables.
+8. Provide installation and run commands.
+9. Test the implementation.
+10. Fix errors before moving to the next phase.
+
+Do not silently remove existing features when updating files.
+
+Maintain a feature checklist and mark each feature as:
+
+- Planned.
+- In Development.
+- Implemented.
+- Tested.
+- Requires External Configuration.
+
+Never mark an integration as implemented or working until it has actually been configured and tested.
+
+# 33\. IMPORTANT REAL-WORLD REQUIREMENTS
+
+This is a real clinic project, not a fictional demo.
+
+Do not invent:
+
+- Doctor qualifications.
+- Doctor photographs.
+- Consultation fees.
+- Contact numbers.
+- Working hours.
+- Bank account information.
+- Insurance partnerships.
+- Patient testimonials.
+- Medical recommendations.
+- Vaccination schedules.
+
+Use clearly identified placeholders for information that will be supplied later.
+
+Keep all these values editable from the Admin Panel.
+
+For payment gateways, email, SMS, WhatsApp, maps, and AI services, explain which external accounts, credentials, subscriptions, or approvals are required.
+
+A website is not production-ready just because it runs locally or looks attractive.
+
+Before calling it production-ready, verify deployment configuration, database connectivity, security, authentication, permissions, payment verification, backups, notifications, and all critical user workflows.
+
+# 34\. FINAL EXPECTED RESULT
+
+Deliver a complete professional pediatric clinic website and management system for Dr. Irfan Ullah Marwat.
+
+The result must include:
+
+- Beautiful public-facing website.
+- Doctor profile.
+- 10 service detail pages.
+- Appointment booking.
+- Clinic availability.
+- Payment module.
+- Payment verification.
+- PDF receipts.
+- Queue and turn management.
+- WhatsApp reminder integration.
+- Parent Portal.
+- Patient records.
+- Prescription management.
+- Admin Dashboard.
+- Receptionist Panel.
+- Vaccination Tracker.
+- Growth Tracker.
+- BMI Calculator.
+- Developmental Milestone Guide.
+- Kids Zone.
+- AI Clinic Assistant.
+- Live Chat integration.
+- Blog.
+- Testimonials.
+- FAQ.
+- Contact and map.
+- English and Urdu.
+- Dark and light mode.
+- Legal pages.
+- Reports and analytics.
+- Security and backups.
+- SEO optimization.
+- Deployment instructions.
+
+**START NOW WITH PHASE 1 ONLY.**
+
+First show the recommended project architecture, installation commands, dependencies, and folder structure. Then build the professional homepage and project foundation.
+
+Do not skip future features from the architecture. Keep the system ready for all subsequent phases.
